@@ -3,27 +3,143 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TitoGames</title>
-<style>
-  :root { color-scheme: light dark; --fg: #1d2430; --muted: #5b6573; --bg: #f7f8fa; --accent: #2b5fd9; }
-  @media (prefers-color-scheme: dark) { :root { --fg: #e8ecf1; --muted: #a2adbb; --bg: #0f1420; --accent: #7ea2ff; } }
-  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 640px; margin: 0 auto; padding: 64px 20px; }
-  h1 { font-size: 2rem; margin: 0 0 4px; }
-  p { color: var(--muted); }
-  a { color: var(--accent); }
-  ul { padding-left: 20px; }
-</style>
+<title>TitoGames: juegos para Android</title>
+<meta name="description" content="TitoGames es un estudio independiente de juegos para Android. Rompecastillos, Sudoku Master y lo que viene después.">
+<meta name="theme-color" content="#FFC52E">
+<link rel="canonical" href="https://tito-games.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tito-games.github.io/">
+<meta property="og:title" content="TitoGames: juegos para Android">
+<meta property="og:description" content="Juegos con los que da gusto perder el rato.">
+<meta property="og:image" content="https://tito-games.github.io/img/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="letras/alegreya-sans-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* Español si el navegador está en español; cualquier otro idioma, inglés. Manda lo que se elija con el botón. */
+(function(){var i=null;try{i=localStorage.getItem('tito.idioma')}catch(e){}
+if(i!=='es'&&i!=='en')i=/^es/i.test(navigator.language||'es')?'es':'en';document.documentElement.lang=i})();
+</script>
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<!--
+  CUANDO UN JUEGO SALGA EN GOOGLE PLAY: en su sección, cambia data-publicado="no" por data-publicado="si".
+  «Próximamente» pasa a ser el botón de descarga. No hay que tocar nada más.
+-->
+<a class="salta" href="#rompecastillos"><span lang="es">Ir a los juegos</span><span lang="en">Skip to the games</span></a>
+
+<header class="cima">
+  <a class="marca" href="./">TitoGames</a>
+  <nav>
+    <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+    <button type="button" id="idioma"><span lang="es"><span class="oculto">Ver en inglés: </span>English</span><span lang="en"><span class="oculto">View in Spanish: </span>Español</span></button>
+  </nav>
+</header>
+
 <main>
-  <h1>TitoGames</h1>
-  <p>Estudio independiente de juegos para Android y PC.</p>
-  <h2>Juegos</h2>
-  <ul>
-    <li><strong>Sudoku Master</strong> · <a href="sudoku-master/privacidad.html">Política de privacidad</a></li>
-    <li><strong>Rompecastillos</strong> · <a href="rompecastillos/privacidad.html">Política de privacidad</a></li>
-  </ul>
+<div class="portada">
+  <h1><span lang="es">Juegos con los que da gusto perder el rato</span><span lang="en">Games worth losing track of time for</span></h1>
+  <p class="lema"><span lang="es">Somos un estudio independiente. Hacemos juegos para Android que empiezas en un momento y dejas cuando quieras.</span><span lang="en">We are an independent studio. We make Android games you can start in a moment and leave whenever you like.</span></p>
+</div>
+
+<nav class="balda" aria-label="Juegos / Games">
+  <a href="#rompecastillos"><img src="img/castillo.webp" width="760" height="669" alt=""><b><span lang="es">Rompecastillos</span><span lang="en">Castlefall</span></b></a>
+  <a href="#sudoku"><img class="ficha" src="img/sudoku.webp" width="392" height="392" alt=""><b>Sudoku Master</b></a>
+  <a href="#hasta-el-fondo"><img src="img/taladro.webp" width="480" height="626" alt=""><b><span lang="es">Hasta el Fondo</span><span lang="en">Rock Bottom</span></b></a>
+  <a href="#jaque"><img src="img/caballo.webp" width="311" height="314" alt=""><b><span lang="es">Jaque a la Horda</span><span lang="en">Checkmate the Horde</span></b></a>
+</nav>
+
+<section class="juego rompe" id="rompecastillos" data-publicado="no">
+  <div class="cuenta">
+    <h2>
+      <img lang="es" src="img/rompecastillos.webp" width="720" height="378" alt="Rompecastillos">
+      <img lang="en" src="img/castlefall.webp" width="720" height="432" alt="Castlefall">
+    </h2>
+    <p class="gancho"><span lang="es">Un solo tiro puede tirar un castillo entero.</span><span lang="en">A single shot can bring down a whole castle.</span></p>
+    <p><span lang="es">Apunta, rebota y busca el punto débil. Cada bloque que rompes suelta otra bola, y cuando revienta el núcleo el muro se viene abajo.</span><span lang="en">Aim, bounce and look for the weak spot. Every block you break drops another ball, and when the core bursts the wall comes down.</span></p>
+    <ul>
+      <li><span lang="es">Cinco castillos y 30 niveles</span><span lang="en">Five castles and 30 levels</span></li>
+      <li><span lang="es">17 cartas que se combinan en poderes</span><span lang="en">17 cards that combine into powers</span></li>
+      <li><span lang="es">Contrarreloj y un muro nuevo cada día</span><span lang="en">Time attack and a new wall every day</span></li>
+      <li><span lang="es">También sin conexión</span><span lang="en">Plays offline too</span></li>
+    </ul>
+    <p class="donde">
+      <a class="baja" href="https://play.google.com/store/apps/details?id=com.titogames.rompecastillos"><span lang="es">Descargar en Google Play</span><span lang="en">Get it on Google Play</span></a>
+      <span class="pronto"><span lang="es">Próximamente en Google Play</span><span lang="en">Coming soon to Google Play</span></span>
+    </p>
+  </div>
+  <div class="pantallas tres">
+    <img lang="es" loading="lazy" src="img/rompe-es-2.webp" width="600" height="1065" alt="Un tiro provoca una avalancha en la mina de cristal">
+    <img lang="es" loading="lazy" src="img/rompe-es-1.webp" width="600" height="1065" alt="Mapa de la fundición, el tercer castillo">
+    <img lang="es" loading="lazy" src="img/rompe-es-3.webp" width="600" height="1065" alt="El núcleo estalla y el muro cae">
+    <img lang="en" loading="lazy" src="img/rompe-en-2.webp" width="600" height="1065" alt="One shot starts an avalanche in the crystal mine">
+    <img lang="en" loading="lazy" src="img/rompe-en-1.webp" width="600" height="1065" alt="Map of the foundry, the third castle">
+    <img lang="en" loading="lazy" src="img/rompe-en-3.webp" width="600" height="1065" alt="The core bursts and the wall falls">
+  </div>
+</section>
+
+<section class="juego sudoku" id="sudoku" data-publicado="no">
+  <div class="cuenta">
+    <h2>Sudoku Master</h2>
+    <p class="gancho"><span lang="es">El sudoku de siempre y los que aún no has probado.</span><span lang="en">The sudoku you know, and the ones you haven’t tried yet.</span></p>
+    <p><span lang="es">Empieza por un clásico 9×9 y salta a Samurai, Gemelos o Alfil cuando te pida más. Un tablero limpio, notas, pistas y nada que estorbe.</span><span lang="en">Start with a classic 9×9 and move on to Samurai, Twins or Bishop when you want more. A clean board, notes, hints and nothing in the way.</span></p>
+    <ul>
+      <li><span lang="es">Variantes para no aburrirte del 9×9</span><span lang="en">Variants for when 9×9 is not enough</span></li>
+      <li><span lang="es">Cinco dificultades, de Fácil a Maestro</span><span lang="en">Five difficulties, from Easy to Master</span></li>
+      <li><span lang="es">Niveles sin fin y retos diarios</span><span lang="en">Endless levels and daily challenges</span></li>
+    </ul>
+    <p class="donde">
+      <a class="baja" href="https://play.google.com/store/apps/details?id=com.titogames.sudokumaster"><span lang="es">Descargar en Google Play</span><span lang="en">Get it on Google Play</span></a>
+      <span class="pronto"><span lang="es">Próximamente en Google Play</span><span lang="en">Coming soon to Google Play</span></span>
+    </p>
+  </div>
+  <div class="pantallas dos">
+    <img loading="lazy" src="img/sudoku-1.webp" width="560" height="867" alt="Tablero clásico 9×9 / Classic 9×9 board">
+    <img loading="lazy" src="img/sudoku-2.webp" width="560" height="500" alt="Variantes de sudoku / Sudoku variants">
+  </div>
+</section>
+
+<div class="taller">
+  <h2><span lang="es">Lo próximo que estamos haciendo</span><span lang="en">What we are making next</span></h2>
+  <section class="fondo" id="hasta-el-fondo">
+    <img class="cosa" loading="lazy" src="img/taladro.webp" width="480" height="626" alt="">
+    <h3>
+      <img lang="es" loading="lazy" src="img/hasta-el-fondo.webp" width="640" height="238" alt="Hasta el Fondo">
+      <img lang="en" loading="lazy" src="img/rock-bottom.webp" width="640" height="233" alt="Rock Bottom">
+    </h3>
+    <p><span lang="es">Taladra cada vez más hondo y vuelve arriba con lo que encuentres. Siempre hay algo más abajo.</span><span lang="en">Drill deeper every time and come back up with whatever you find. There is always something further down.</span></p>
+  </section>
+  <section class="jaque" id="jaque">
+    <h3>
+      <img lang="es" loading="lazy" src="img/jaque.webp" width="560" height="345" alt="Jaque a la Horda">
+      <span lang="en">Checkmate the Horde</span>
+    </h3>
+    <p><span lang="es">Tus piezas de ajedrez contra una horda que no para de llegar. Las reglas ya las conoces; lo que viene por el tablero, no.</span><span lang="en">Your chess pieces against a horde that keeps on coming. You already know the rules, but not what is crossing the board.</span></p>
+  </section>
+</div>
 </main>
+
+<footer id="contacto">
+  <div>
+    <h2><span lang="es">Escríbenos</span><span lang="en">Write to us</span></h2>
+    <p><span lang="es">Un fallo, una idea o lo que se te ocurra. Lo leemos todo.</span><span lang="en">A bug, an idea or anything else. We read everything.</span></p>
+    <a class="correo" href="mailto:titogames.dev.contact@gmail.com">titogames.dev.contact@gmail.com</a>
+  </div>
+  <div>
+    <h3><span lang="es">Privacidad</span><span lang="en">Privacy</span></h3>
+    <ul>
+      <li><a href="rompecastillos/privacidad.html"><span lang="es">Rompecastillos</span><span lang="en">Castlefall</span></a></li>
+      <li><a href="sudoku-master/privacidad.html">Sudoku Master</a></li>
+    </ul>
+  </div>
+  <p class="pie">© 2026 TitoGames</p>
+</footer>
+
+<script>
+(function(){var d=document.documentElement,T={es:'TitoGames: juegos para Android',en:'TitoGames: games for Android'};
+function pon(){document.title=T[d.lang]}
+document.getElementById('idioma').onclick=function(){d.lang=d.lang==='es'?'en':'es';try{localStorage.setItem('tito.idioma',d.lang)}catch(e){}pon()};pon()})();
+</script>
 </body>
 </html>
