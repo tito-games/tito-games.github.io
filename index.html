@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TitoGames: juegos para Android</title>
-<meta name="description" content="TitoGames es un estudio independiente de juegos para Android. Rompecastillos, Sudoku Master y lo que viene después.">
-<meta name="theme-color" content="#FFC52E">
+<title>TitoGames Studio: juegos para Android</title>
+<meta name="description" content="TitoGames Studio hace juegos para Android: Rompecastillos, Sudoku Master, Jaque a la Horda y Hasta el Fondo.">
+<meta name="theme-color" content="#080B22">
 <link rel="canonical" href="https://tito-games.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tito-games.github.io/">
-<meta property="og:title" content="TitoGames: juegos para Android">
-<meta property="og:description" content="Juegos con los que da gusto perder el rato.">
-<meta property="og:image" content="https://tito-games.github.io/img/compartir.png">
+<meta property="og:title" content="TitoGames Studio">
+<meta property="og:description" content="Juegos para Android: castillos que se derrumban, sudokus, ajedrez contra una horda y un taladro sin fondo.">
+<meta property="og:image" content="https://tito-games.github.io/img/compartir.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icono.svg" type="image/svg+xml">
-<link rel="preload" href="letras/alegreya-sans-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="letras/sora.woff2" as="font" type="font/woff2" crossorigin>
 <script>
 /* Español si el navegador está en español; cualquier otro idioma, inglés. Manda lo que se elija con el botón. */
 (function(){var i=null;try{i=localStorage.getItem('tito.idioma')}catch(e){}
@@ -30,101 +30,123 @@ if(i!=='es'&&i!=='en')i=/^es/i.test(navigator.language||'es')?'es':'en';document
 <a class="salta" href="#rompecastillos"><span lang="es">Ir a los juegos</span><span lang="en">Skip to the games</span></a>
 
 <header class="cima">
-  <a class="marca" href="./">TitoGames</a>
-  <nav>
-    <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
-    <button type="button" id="idioma"><span lang="es"><span class="oculto">Ver en inglés: </span>English</span><span lang="en"><span class="oculto">View in Spanish: </span>Español</span></button>
+  <nav class="indice">
+    <a href="#rompecastillos"><span lang="es">Rompecastillos</span><span lang="en">Castlefall</span></a>
+    <a href="#sudoku">Sudoku Master</a>
+    <a href="#jaque"><span lang="es">Jaque a la Horda</span><span lang="en">Checkmate the Horde</span></a>
+    <a href="#hasta-el-fondo"><span lang="es">Hasta el Fondo</span><span lang="en">Rock Bottom</span></a>
   </nav>
+  <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+  <button type="button" id="idioma"><span lang="es"><span class="oculto">Ver en inglés: </span>English</span><span lang="en"><span class="oculto">View in Spanish: </span>Español</span></button>
 </header>
 
 <main>
-<div class="portada">
-  <h1><span lang="es">Juegos con los que da gusto perder el rato</span><span lang="en">Games worth losing track of time for</span></h1>
-  <p class="lema"><span lang="es">Somos un estudio independiente. Hacemos juegos para Android que empiezas en un momento y dejas cuando quieras.</span><span lang="en">We are an independent studio. We make Android games you can start in a moment and leave whenever you like.</span></p>
-</div>
-
-<nav class="balda" aria-label="Juegos / Games">
-  <a href="#rompecastillos"><img src="img/castillo.webp" width="760" height="669" alt=""><b><span lang="es">Rompecastillos</span><span lang="en">Castlefall</span></b></a>
-  <a href="#sudoku"><img class="ficha" src="img/sudoku.webp" width="392" height="392" alt=""><b>Sudoku Master</b></a>
-  <a href="#hasta-el-fondo"><img src="img/taladro.webp" width="480" height="626" alt=""><b><span lang="es">Hasta el Fondo</span><span lang="en">Rock Bottom</span></b></a>
-  <a href="#jaque"><img src="img/caballo.webp" width="311" height="314" alt=""><b><span lang="es">Jaque a la Horda</span><span lang="en">Checkmate the Horde</span></b></a>
-</nav>
-
-<section class="juego rompe" id="rompecastillos" data-publicado="no">
-  <div class="cuenta">
-    <h2>
-      <img lang="es" src="img/rompecastillos.webp" width="720" height="378" alt="Rompecastillos">
-      <img lang="en" src="img/castlefall.webp" width="720" height="432" alt="Castlefall">
-    </h2>
-    <p class="gancho"><span lang="es">Un solo tiro puede tirar un castillo entero.</span><span lang="en">A single shot can bring down a whole castle.</span></p>
-    <p><span lang="es">Apunta, rebota y busca el punto débil. Cada bloque que rompes suelta otra bola, y cuando revienta el núcleo el muro se viene abajo.</span><span lang="en">Aim, bounce and look for the weak spot. Every block you break drops another ball, and when the core bursts the wall comes down.</span></p>
-    <ul>
-      <li><span lang="es">Cinco castillos y 30 niveles</span><span lang="en">Five castles and 30 levels</span></li>
-      <li><span lang="es">17 cartas que se combinan en poderes</span><span lang="en">17 cards that combine into powers</span></li>
-      <li><span lang="es">Contrarreloj y un muro nuevo cada día</span><span lang="en">Time attack and a new wall every day</span></li>
-      <li><span lang="es">También sin conexión</span><span lang="en">Plays offline too</span></li>
-    </ul>
-    <p class="donde">
-      <a class="baja" href="https://play.google.com/store/apps/details?id=com.titogames.rompecastillos"><span lang="es">Descargar en Google Play</span><span lang="en">Get it on Google Play</span></a>
-      <span class="pronto"><span lang="es">Próximamente en Google Play</span><span lang="en">Coming soon to Google Play</span></span>
-    </p>
-  </div>
-  <div class="pantallas tres">
-    <img lang="es" loading="lazy" src="img/rompe-es-2.webp" width="600" height="1065" alt="Un tiro provoca una avalancha en la mina de cristal">
-    <img lang="es" loading="lazy" src="img/rompe-es-1.webp" width="600" height="1065" alt="Mapa de la fundición, el tercer castillo">
-    <img lang="es" loading="lazy" src="img/rompe-es-3.webp" width="600" height="1065" alt="El núcleo estalla y el muro cae">
-    <img lang="en" loading="lazy" src="img/rompe-en-2.webp" width="600" height="1065" alt="One shot starts an avalanche in the crystal mine">
-    <img lang="en" loading="lazy" src="img/rompe-en-1.webp" width="600" height="1065" alt="Map of the foundry, the third castle">
-    <img lang="en" loading="lazy" src="img/rompe-en-3.webp" width="600" height="1065" alt="The core bursts and the wall falls">
+<section class="portada">
+  <picture class="valle"><source media="(max-width:860px)" srcset="img/valle-m.webp"><img src="img/valle.webp" width="2560" height="1440" alt="" fetchpriority="high"></picture>
+  <img class="castillo" src="img/castillo-0.webp" width="1200" height="1056" alt="">
+  <img class="nieve" src="img/nieve.webp" width="1400" height="560" alt="">
+  <canvas aria-hidden="true"></canvas>
+  <div class="saludo">
+    <h1><img src="img/titogames-studio.webp" width="1300" height="382" alt="TitoGames Studio"></h1>
+    <p class="lema"><span lang="es">Derriba castillos, resuelve sudokus, frena a una horda y taladra hasta el fondo. En tu Android.</span><span lang="en">Bring down castles, solve sudokus, hold off a horde and drill to rock bottom. On your Android.</span></p>
+    <a class="boton" href="#rompecastillos"><span lang="es">Ver los juegos</span><span lang="en">See the games</span></a>
   </div>
 </section>
 
-<section class="juego sudoku" id="sudoku" data-publicado="no">
+<section class="juego" id="rompecastillos" data-publicado="no" data-mundo="1">
+  <img class="escena" data-m="0" data-src="img/valle.webp" alt="">
+  <img class="escena ve" data-m="1" src="img/cueva.webp" loading=lazy alt="">
+  <img class="escena" data-m="2" data-src="img/forja.webp" alt="">
+  <img class="escena" data-m="3" data-src="img/ruinas.webp" alt="">
+  <img class="escena" data-m="4" data-src="img/cosmos.webp" alt="">
+  <div class="muro" aria-hidden="true">
+    <img class="" data-m="0" data-src="img/castillo-0.webp" width="1200" height="1056" alt="">
+    <img class="ve" data-m="1" src="img/castillo-1.webp" width="1000" height="834" loading=lazy alt="">
+    <img class="" data-m="2" data-src="img/castillo-2.webp" width="1000" height="873" alt="">
+    <img class="" data-m="3" data-src="img/castillo-3.webp" width="1000" height="937" alt="">
+    <img class="" data-m="4" data-src="img/castillo-4.webp" width="1000" height="915" alt="">
+  </div>
+  <div class="cuenta">
+    <h2>
+      <img lang="es" src="img/rompecastillos.webp" width="720" height="378" loading="lazy" alt="Rompecastillos">
+      <img lang="en" src="img/castlefall.webp" width="720" height="432" loading="lazy" alt="Castlefall">
+    </h2>
+    <p class="gancho"><span lang="es">Un solo tiro puede tirar un castillo entero.</span><span lang="en">A single shot can bring down a whole castle.</span></p>
+    <p class="datos"><span lang="es">Apunta, rebota y busca el punto débil. Cinco castillos, 30 niveles, 17 cartas que se combinan en poderes y un muro nuevo cada día. También sin conexión.</span><span lang="en">Aim, bounce and look for the weak spot. Five castles, 30 levels, 17 cards that combine into powers and a new wall every day. Plays offline too.</span></p>
+    <div class="mundos" role="group" aria-label="Mundos / Worlds">
+      <button type="button" data-m="0" aria-pressed="false" title="Cumbre helada"><img src="img/mini-0.webp" loading="lazy" alt=""><span class="oculto"><span lang="es">Cumbre helada</span><span lang="en">Frozen peak</span></span></button>
+      <button type="button" data-m="1" aria-pressed="true" title="Mina de cristal"><img src="img/mini-1.webp" loading="lazy" alt=""><span class="oculto"><span lang="es">Mina de cristal</span><span lang="en">Crystal mine</span></span></button>
+      <button type="button" data-m="2" aria-pressed="false" title="La fundición"><img src="img/mini-2.webp" loading="lazy" alt=""><span class="oculto"><span lang="es">La fundición</span><span lang="en">The foundry</span></span></button>
+      <button type="button" data-m="3" aria-pressed="false" title="Templo de jade"><img src="img/mini-3.webp" loading="lazy" alt=""><span class="oculto"><span lang="es">Templo de jade</span><span lang="en">Jade temple</span></span></button>
+      <button type="button" data-m="4" aria-pressed="false" title="Más allá del cielo"><img src="img/mini-4.webp" loading="lazy" alt=""><span class="oculto"><span lang="es">Más allá del cielo</span><span lang="en">Beyond the sky</span></span></button>
+    </div>
+    <p class="donde">
+      <a class="boton baja" href="https://play.google.com/store/apps/details?id=com.titogames.rompecastillos"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 2.8v18.4c0 .8.9 1.3 1.6.8l14-9.2a1 1 0 0 0 0-1.6l-14-9.2C5.9 1.5 5 2 5 2.8Z"/></svg><span lang="es">Descargar en Google Play</span><span lang="en">Get it on Google Play</span></a>
+      <span class="pronto"><span lang="es">Próximamente en Google Play</span><span lang="en">Coming soon to Google Play</span></span>
+    </p>
+  </div>
+  <button class="pantalla" type="button">
+    <video muted loop playsinline preload="none" poster="img/cartel-rompe-es.webp" data-es="video/rompe-es.mp4" data-en="video/rompe-en.mp4" data-cartel-en="img/cartel-rompe-en.webp" width="540" height="960"></video><i></i>
+    <span class="oculto"><span lang="es">Partida de Rompecastillos. Pulsa para parar o seguir el vídeo.</span><span lang="en">Castlefall gameplay. Press to pause or play the video.</span></span>
+  </button>
+</section>
+
+<section class="juego" id="sudoku" data-publicado="no">
+  <img class="escena" src="img/tablero.webp" loading="lazy" alt="">
   <div class="cuenta">
     <h2>Sudoku Master</h2>
     <p class="gancho"><span lang="es">El sudoku de siempre y los que aún no has probado.</span><span lang="en">The sudoku you know, and the ones you haven’t tried yet.</span></p>
-    <p><span lang="es">Empieza por un clásico 9×9 y salta a Samurai, Gemelos o Alfil cuando te pida más. Un tablero limpio, notas, pistas y nada que estorbe.</span><span lang="en">Start with a classic 9×9 and move on to Samurai, Twins or Bishop when you want more. A clean board, notes, hints and nothing in the way.</span></p>
-    <ul>
-      <li><span lang="es">Variantes para no aburrirte del 9×9</span><span lang="en">Variants for when 9×9 is not enough</span></li>
-      <li><span lang="es">Cinco dificultades, de Fácil a Maestro</span><span lang="en">Five difficulties, from Easy to Master</span></li>
-      <li><span lang="es">Niveles sin fin y retos diarios</span><span lang="en">Endless levels and daily challenges</span></li>
-    </ul>
+    <p class="datos"><span lang="es">Empieza por un clásico 9×9 y salta a Samurai, Gemelos o Alfil cuando te pida más. Cinco dificultades, de Fácil a Maestro, y retos diarios.</span><span lang="en">Start with a classic 9×9 and move on to Samurai, Twins or Bishop when you want more. Five difficulties, from Easy to Master, and daily challenges.</span></p>
     <p class="donde">
-      <a class="baja" href="https://play.google.com/store/apps/details?id=com.titogames.sudokumaster"><span lang="es">Descargar en Google Play</span><span lang="en">Get it on Google Play</span></a>
+      <a class="boton baja" href="https://play.google.com/store/apps/details?id=com.titogames.sudokumaster"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 2.8v18.4c0 .8.9 1.3 1.6.8l14-9.2a1 1 0 0 0 0-1.6l-14-9.2C5.9 1.5 5 2 5 2.8Z"/></svg><span lang="es">Descargar en Google Play</span><span lang="en">Get it on Google Play</span></a>
       <span class="pronto"><span lang="es">Próximamente en Google Play</span><span lang="en">Coming soon to Google Play</span></span>
     </p>
   </div>
-  <div class="pantallas dos">
-    <img loading="lazy" src="img/sudoku-1.webp" width="560" height="867" alt="Tablero clásico 9×9 / Classic 9×9 board">
-    <img loading="lazy" src="img/sudoku-2.webp" width="560" height="500" alt="Variantes de sudoku / Sudoku variants">
-  </div>
+  <div class="pantalla" style="cursor:auto"><img src="img/sudoku-1.webp" loading="lazy" width="560" height="867" alt="Tablero clásico 9×9 / Classic 9×9 board"></div>
 </section>
 
-<div class="taller">
-  <h2><span lang="es">Lo próximo que estamos haciendo</span><span lang="en">What we are making next</span></h2>
-  <section class="fondo" id="hasta-el-fondo">
-    <img class="cosa" loading="lazy" src="img/taladro.webp" width="480" height="626" alt="">
-    <h3>
-      <img lang="es" loading="lazy" src="img/hasta-el-fondo.webp" width="640" height="238" alt="Hasta el Fondo">
-      <img lang="en" loading="lazy" src="img/rock-bottom.webp" width="640" height="233" alt="Rock Bottom">
-    </h3>
-    <p><span lang="es">Taladra cada vez más hondo y vuelve arriba con lo que encuentres. Siempre hay algo más abajo.</span><span lang="en">Drill deeper every time and come back up with whatever you find. There is always something further down.</span></p>
-  </section>
-  <section class="jaque" id="jaque">
-    <h3>
-      <img lang="es" loading="lazy" src="img/jaque.webp" width="560" height="345" alt="Jaque a la Horda">
+<section class="juego" id="jaque">
+  <img class="escena" src="img/ejercito.webp" loading="lazy" alt="">
+  <div class="cuenta">
+    <h2>
+      <img lang="es" src="img/jaque.webp" width="560" height="345" loading="lazy" alt="Jaque a la Horda">
       <span lang="en">Checkmate the Horde</span>
-    </h3>
-    <p><span lang="es">Tus piezas de ajedrez contra una horda que no para de llegar. Las reglas ya las conoces; lo que viene por el tablero, no.</span><span lang="en">Your chess pieces against a horde that keeps on coming. You already know the rules, but not what is crossing the board.</span></p>
-  </section>
-</div>
+    </h2>
+    <p class="gancho"><span lang="es">Ajedrez contra una horda que no para de llegar.</span><span lang="en">Chess against a horde that keeps on coming.</span></p>
+    <p class="datos"><span lang="es">Las reglas ya las conoces; lo que viene por el tablero, no. Encadena capturas y no dejes que lleguen a tu muralla.</span><span lang="en">You already know the rules, but not what is crossing the board. Chain your captures and keep them away from your wall.</span></p>
+    <p class="pronto"><span lang="es">En desarrollo</span><span lang="en">In development</span></p>
+  </div>
+  <button class="pantalla" type="button">
+    <video muted loop playsinline preload="none" poster="img/cartel-jaque.webp" data-es="video/jaque.mp4" width="540" height="960"></video><i></i>
+    <span class="oculto"><span lang="es">Partida de Jaque a la Horda. Pulsa para parar o seguir el vídeo.</span><span lang="en">Checkmate the Horde gameplay. Press to pause or play the video.</span></span>
+  </button>
+</section>
+
+<section class="juego" id="hasta-el-fondo">
+  <img class="escena" src="img/setas.webp" loading="lazy" alt="">
+  <img class="taladro" src="img/taladro.webp" loading="lazy" width="480" height="626" alt="">
+  <div class="cuenta">
+    <h2>
+      <img lang="es" src="img/hasta-el-fondo.webp" width="640" height="238" loading="lazy" alt="Hasta el Fondo">
+      <img lang="en" src="img/rock-bottom.webp" width="640" height="233" loading="lazy" alt="Rock Bottom">
+    </h2>
+    <p class="gancho"><span lang="es">Siempre hay algo más abajo.</span><span lang="en">There is always something further down.</span></p>
+    <p class="datos"><span lang="es">Taladra cada vez más hondo, esquiva lo que vive en las grutas y vuelve arriba con lo que encuentres antes de quedarte sin batería.</span><span lang="en">Drill deeper every time, dodge what lives in the caves and come back up with your finds before the battery runs out.</span></p>
+    <p class="pronto"><span lang="es">En desarrollo</span><span lang="en">In development</span></p>
+  </div>
+  <button class="pantalla" type="button">
+    <video muted loop playsinline preload="none" poster="img/cartel-fondo.webp" data-es="video/fondo.mp4" width="540" height="960"></video><i></i>
+    <span class="oculto"><span lang="es">Partida de Hasta el Fondo. Pulsa para parar o seguir el vídeo.</span><span lang="en">Rock Bottom gameplay. Press to pause or play the video.</span></span>
+  </button>
+</section>
 </main>
 
 <footer id="contacto">
+  <img class="escena" src="img/valle.webp" loading="lazy" alt="">
   <div>
     <h2><span lang="es">Escríbenos</span><span lang="en">Write to us</span></h2>
     <p><span lang="es">Un fallo, una idea o lo que se te ocurra. Lo leemos todo.</span><span lang="en">A bug, an idea or anything else. We read everything.</span></p>
-    <a class="correo" href="mailto:titogames.dev.contact@gmail.com">titogames.dev.contact@gmail.com</a>
+    <a class="boton correo" href="mailto:titogames.dev.contact@gmail.com">titogames.dev.contact@gmail.com</a>
   </div>
   <div>
     <h3><span lang="es">Privacidad</span><span lang="en">Privacy</span></h3>
@@ -133,13 +155,47 @@ if(i!=='es'&&i!=='en')i=/^es/i.test(navigator.language||'es')?'es':'en';document
       <li><a href="sudoku-master/privacidad.html">Sudoku Master</a></li>
     </ul>
   </div>
-  <p class="pie">© 2026 TitoGames</p>
+  <p class="pie">© 2026 TitoGames Studio</p>
 </footer>
 
 <script>
-(function(){var d=document.documentElement,T={es:'TitoGames: juegos para Android',en:'TitoGames: games for Android'};
-function pon(){document.title=T[d.lang]}
-document.getElementById('idioma').onclick=function(){d.lang=d.lang==='es'?'en':'es';try{localStorage.setItem('tito.idioma',d.lang)}catch(e){}pon()};pon()})();
+(function(){
+var d=document.documentElement,$=function(s,e){return[].slice.call((e||document).querySelectorAll(s))},T={es:'TitoGames Studio: juegos para Android',en:'TitoGames Studio: games for Android'};
+var quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* vídeos: se cargan al acercarse, solo corren a la vista y se paran al pulsarlos */
+var V=$('video');
+function pon(v){var en=d.lang==='en'&&v.dataset.en,u=en?v.dataset.en:v.dataset.es;v.dataset.cartelEs=v.dataset.cartelEs||v.getAttribute('poster');v.poster=en?v.dataset.cartelEn:v.dataset.cartelEs;if(v.cerca&&v.getAttribute('src')!==u)v.src=u;marca(v)}
+function marca(v){v.parentNode.classList.toggle('quieta',!!v.parado)}
+function anda(v){if(v.vista&&!v.parado){var p=v.play();if(p)p.catch(function(e){if(e.name==='NotAllowedError'){v.parado=true;marca(v)}})}else v.pause()}
+V.forEach(function(v){v.muted=true;v.parado=quieto;v.parentNode.addEventListener('click',function(){v.parado=!v.parado;v.cerca=true;pon(v);anda(v)})});
+var cerca=new IntersectionObserver(function(l){l.forEach(function(e){if(e.isIntersecting&&!e.target.cerca){e.target.cerca=true;pon(e.target);anda(e.target)}})},{rootMargin:'60% 0px'});
+var vista=new IntersectionObserver(function(l){l.forEach(function(e){e.target.vista=e.isIntersecting;anda(e.target)})},{threshold:.25});
+V.forEach(function(v){if(!quieto)cerca.observe(v);vista.observe(v)});
+
+/* idioma */
+function idioma(){document.title=T[d.lang];V.forEach(function(v){pon(v);anda(v)})}
+idioma();
+document.getElementById('idioma').addEventListener('click',function(){d.lang=d.lang==='es'?'en':'es';try{localStorage.setItem('tito.idioma',d.lang)}catch(e){}idioma()});
+
+/* los cinco mundos de Rompecastillos */
+var R=document.getElementById('rompecastillos'),turno=0;
+function trae(m){return Promise.all($('[data-m="'+m+'"]',R).filter(function(i){return i.tagName==='IMG'}).map(function(i){if(i.dataset.src){i.src=i.dataset.src;delete i.dataset.src}return i.decode?i.decode().catch(function(){}):0}))}
+$('.mundos button').forEach(function(b){
+ b.addEventListener('pointerenter',function(){trae(b.dataset.m)});
+ b.addEventListener('click',function(){var m=b.dataset.m,yo=++turno;$('.mundos button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  trae(m).then(function(){if(yo!==turno)return;R.dataset.mundo=m;$('img[data-m]',R).forEach(function(i){i.classList.toggle('ve',i.dataset.m===m)})})})});
+
+/* nieve de la portada */
+var P=document.querySelector('.portada'),c=P.querySelector('canvas'),x=c.getContext('2d'),W,H,k,N=[],corre=false,antes=0;
+function mide(){k=Math.min(2,window.devicePixelRatio||1);W=P.clientWidth;H=P.clientHeight;c.width=W*k;c.height=H*k;x.setTransform(k,0,0,k,0,0);var n=Math.round(Math.min(150,W*H/9000));while(N.length<n)N.push({x:Math.random(),y:Math.random(),r:.7+Math.pow(Math.random(),3)*3.4,f:Math.random()*6.3});N.length=n}
+function nieva(t){if(!corre)return;var dt=Math.min(.05,(t-antes)/1000||0);antes=t;x.clearRect(0,0,W,H);x.fillStyle='#fff';N.forEach(function(q){q.y+=dt*(14+q.r*20)/H;q.x+=dt*(Math.sin(t/1700+q.f)*9+7)/W;if(q.y>1.02){q.y=-.02;q.x=Math.random()}if(q.x>1.02)q.x=-.02;x.globalAlpha=Math.min(.92,.34+q.r*.15);x.beginPath();x.arc(q.x*W,q.y*H,q.r,0,6.3);x.fill()});requestAnimationFrame(nieva)}
+if(!quieto){mide();addEventListener('resize',mide);new IntersectionObserver(function(l){var v=l[l.length-1].isIntersecting;if(v&&!corre){corre=true;antes=performance.now();requestAnimationFrame(nieva)}else corre=v}).observe(P);
+
+/* la portada tiene fondo: cada capa se mueve un poco distinto con el ratón */
+var capas=[['.valle',-9],['.castillo',10],['.nieve',24]].map(function(a){return[P.querySelector(a[0]),a[1]]});
+if(matchMedia('(hover:hover) and (min-width:861px)').matches)P.addEventListener('pointermove',function(e){var q=e.clientX/W-.5;capas.forEach(function(a){a[0].style.transition='transform .5s ease-out';a[0].style.transform='translateX('+(-q*a[1]).toFixed(1)+'px)'})})}
+})();
 </script>
 </body>
 </html>
